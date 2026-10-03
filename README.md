@@ -11,15 +11,21 @@ gleam add ernest@1
 ```gleam
 import ernest
 
-pub fn diagnostic_to_html(content: String) -> String {
-  case ernest.parse(content) {
-    // The diagnostic parsed successfully, convert it to colourful HTML
-    Ok(diagnostic) ->
-      "<pre><code>" <> ernest.to_html(diagnostic) <> "</pre></code>"
+pub fn main() -> Nil {
+  let diagnostic =
+    "error: Unknown variable
+    ┌─ /path/to/project/src/project.gleam:4:3
+    │
+  4 │   println(\"Hello, World!\")
+    │   ^^^^^^^
 
-    // This doesn't seem to be a diagnostic, pass it through as-is.
-    Error(Nil) -> "<pre><code>" <> content <> "</pre></code>"
-  }
+  The name `println` is not in scope here.
+  Did you mean one of these:
+
+    - io.println"
+
+  let assert Ok(diagnostic) = ernest.parse(diagnostic) 
+  io.println(ernest.to_ansi(diagnostic))
 }
 ```
 
