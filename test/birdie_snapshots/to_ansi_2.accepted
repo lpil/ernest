@@ -1,0 +1,26 @@
+---
+version: 2.0.2
+title: to_ansi_2
+file: ./test/ernest_test.gleam
+test_name: to_ansi_2_test
+---
+[1m[31merror[39m[22m[1m: Type mismatch
+[22m   [36m┌─[39m /Users/louis/src/gleam/ernest/src/ernest.gleam:33:34
+   [36m│[39m
+[36m33 │[39m     use #(level, in) <- result.try([31mcase diagnostic {[39m
+[36m   │[39m [31m╭──────────────────────────────────^[39m
+[36m34 │[39m [31m│     "error: " <> in -> #(ErrorLevel, in)[39m
+[36m35 │[39m [31m│     "warning: " <> in -> #(WarningLevel, in)[39m
+[36m36 │[39m [31m│     _ -> Error(Nil)[39m
+[36m37 │[39m [31m│   })[39m
+[36m   │[39m [31m╰───^ Did you mean to wrap this in an `Ok`?[39m
+
+Expected type:
+
+    Result(#(a, String), Nil)
+
+Found type:
+
+    #(Level, String)
+
+

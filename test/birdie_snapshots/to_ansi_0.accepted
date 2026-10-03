@@ -1,0 +1,13 @@
+---
+version: 2.0.2
+title: to_ansi_0
+file: ./test/ernest_test.gleam
+test_name: to_ansi_0_test
+---
+[1m[33mwarning[39m[22m[1m: Unused private constant
+[22m   [36m┌─[39m /Users/louis/src/gleam/ernest/dev/ernest_dev.gleam:11:1
+   [36m│[39m
+[36m11 │[39m [33mconst error1 =[39m
+[36m   │[39m [33m^^^^^^^^^^^^ This private constant is never used[39m
+
+

@@ -1,0 +1,17 @@
+---
+version: 2.0.2
+title: to_ansi_1
+file: ./test/ernest_test.gleam
+test_name: to_ansi_1_test
+---
+[1m[31merror[39m[22m[1m: Unknown variable
+[22m  [36m┌─[39m /path/to/project/src/project.gleam:4:3
+  [36m│[39m
+[36m4 │[39m   [31mprintln[39m("Hello, World!")
+[36m  │[39m   [31m^^^^^^^[39m
+
+The name `println` is not in scope here.
+Did you mean one of these:
+
+  - io.println
+

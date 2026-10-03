@@ -1,0 +1,17 @@
+---
+version: 2.0.2
+title: to_html_1
+file: ./test/ernest_test.gleam
+test_name: to_html_1_test
+---
+<span class=diagnostic-red-bold>error</span><span class=diagnostic-bold>: Unknown variable
+</span>  <span class=diagnostic-cyan>┌─</span> /path/to/project/src/project.gleam:4:3
+  <span class=diagnostic-cyan>│</span>
+<span class=diagnostic-cyan>4 │</span>   <span class=diagnostic-red>println</span>("Hello, World!")
+<span class=diagnostic-cyan>  │</span>   <span class=diagnostic-red>^^^^^^^</span>
+
+The name `println` is not in scope here.
+Did you mean one of these:
+
+  - io.println
+

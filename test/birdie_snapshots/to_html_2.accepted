@@ -1,0 +1,26 @@
+---
+version: 2.0.2
+title: to_html_2
+file: ./test/ernest_test.gleam
+test_name: to_html_2_test
+---
+<span class=diagnostic-red-bold>error</span><span class=diagnostic-bold>: Type mismatch
+</span>   <span class=diagnostic-cyan>┌─</span> /Users/louis/src/gleam/ernest/src/ernest.gleam:33:34
+   <span class=diagnostic-cyan>│</span>
+<span class=diagnostic-cyan>33 │</span>     use #(level, in) <- result.try(<span class=diagnostic-red>case diagnostic {</span>
+<span class=diagnostic-cyan>   │</span> <span class=diagnostic-red>╭──────────────────────────────────^</span>
+<span class=diagnostic-cyan>34 │</span> <span class=diagnostic-red>│     &quot;error: &quot; &lt;&gt; in -&gt; #(ErrorLevel, in)</span>
+<span class=diagnostic-cyan>35 │</span> <span class=diagnostic-red>│     &quot;warning: &quot; &lt;&gt; in -&gt; #(WarningLevel, in)</span>
+<span class=diagnostic-cyan>36 │</span> <span class=diagnostic-red>│     _ -&gt; Error(Nil)</span>
+<span class=diagnostic-cyan>37 │</span> <span class=diagnostic-red>│   })</span>
+<span class=diagnostic-cyan>   │</span> <span class=diagnostic-red>╰───^ Did you mean to wrap this in an `Ok`?</span>
+
+Expected type:
+
+    Result(#(a, String), Nil)
+
+Found type:
+
+    #(Level, String)
+
+

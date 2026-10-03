@@ -1,0 +1,13 @@
+---
+version: 2.0.2
+title: to_html_0
+file: ./test/ernest_test.gleam
+test_name: to_html_0_test
+---
+<span class=diagnostic-yellow-bold>warning</span><span class=diagnostic-bold>: Unused private constant
+</span>   <span class=diagnostic-cyan>┌─</span> /Users/louis/src/gleam/ernest/dev/ernest_dev.gleam:11:1
+   <span class=diagnostic-cyan>│</span>
+<span class=diagnostic-cyan>11 │</span> <span class=diagnostic-yellow>const error1 =</span>
+<span class=diagnostic-cyan>   │</span> <span class=diagnostic-yellow>^^^^^^^^^^^^ This private constant is never used</span>
+
+
