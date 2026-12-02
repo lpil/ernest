@@ -200,7 +200,7 @@ pub fn parse(diagnostic: String) -> Result(Diagnostic, Nil) {
 
   use line <- result.try(int.parse(line))
   use column <- result.try(int.parse(column))
-  let gutter_size = string.byte_size(gutter)
+  let gutter_size = string.code_unit_size(gutter)
 
   Ok(Diagnostic(
     level:,
